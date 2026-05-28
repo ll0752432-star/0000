@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+    <title>غريب | غرفة الظلام</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+    <!-- Protection: disable right-click, text selection, drag, and devtools shortcuts -->
+    <script>
+      (function(){
+        // Disable right-click context menu
+        document.addEventListener('contextmenu', function(e){ e.preventDefault(); return false; }, true);
+        // Disable text selection via CSS injection
+        var s = document.createElement('style');
+        s.textContent = 'body { -webkit-user-select: none; -moz-user-select: none; user-select: none; } input, textarea { -webkit-user-select: text; -moz-user-select: text; user-select: text; }';
+        document.head.appendChild(s);
+        // Disable common devtools shortcuts
+        document.addEventListener('keydown', function(e){
+          if (
+            e.key === 'F12' ||
+            (e.ctrlKey && e.shiftKey && (e.key === 'I' || e.key === 'i' || e.key === 'J' || e.key === 'j' || e.key === 'C' || e.key === 'c')) ||
+            (e.ctrlKey && (e.key === 'U' || e.key === 'u'))
+          ) { e.preventDefault(); e.stopPropagation(); return false; }
+        }, true);
+        // Disable drag
+        document.addEventListener('dragstart', function(e){ e.preventDefault(); }, true);
+        // Disable print
+        window.addEventListener('beforeprint', function(e){ e.preventDefault(); }, true);
+        // Anti devtools size detection (subtle)
+        var _w = window.outerWidth - window.innerWidth;
+        var _h = window.outerHeight - window.innerHeight;
+        setInterval(function(){
+          if(window.outerWidth - window.innerWidth > _w + 100 || window.outerHeight - window.innerHeight > _h + 100){
+            document.body.innerHTML = '<div style="display:flex;align-items:center;justify-content:center;height:100vh;background:#0a0a0f;color:rgba(255,255,255,0.3);font-family:Tajawal,sans-serif;font-size:18px;direction:rtl;text-align:center">يُمنع استخدام أدوات المطور على هذا الموقع</div>';
+          }
+        }, 1000);
+      })();
+    </script>
+    <script type="module" crossorigin src="/assets/index-uxgkxRPf.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BhdE45og.css">
+  </head>
+  <body class="dark">
+    <div id="root"></div>
+  </body>
+</html>
